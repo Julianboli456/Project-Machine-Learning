@@ -21,7 +21,7 @@ Memprediksi `SalePrice` dari 79 fitur pada dataset Kaggle *House Prices: Advance
 Notebook membuat `holdout_ids.csv` sendiri saat dijalankan.
 
 ## Versi pustaka yang dipakai
-Python 3.14.7, numpy 2.5.3, pandas 3.1.1, scikit-learn 1.9.1, matplotlib 3.11.2.
+Python 3.13.9, numpy 2.3.5, pandas 2.3.3, scikit-learn 1.7.2 (matplotlib dan jupyter versi terbaru).
 
 ## Sumber data
 De Cock, D. (2011). Ames, Iowa: Alternative to the Boston Housing Data as an end of semester regression project. *Journal of Statistics Education, 19*(3). Data dari Kaggle tunduk pada ketentuan kompetisinya.
